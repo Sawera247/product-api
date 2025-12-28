@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "name": "laptop",
+    "price": 35000,
+    "image": "https://laptopmedia.com/wp-content/uploads/2022/09/1-4.jpg"
+  },
+  {
+    "id": 2,
+    "name": "table",
+    "price": 3500,
+    "image": "http://www.domli.co.uk/cdn/shop/collections/oak-solid-wood-table-with-square-metal-legs.jpg?v=1724154141&width=2048"
+  }
+]
